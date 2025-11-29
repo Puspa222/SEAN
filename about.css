@@ -1,0 +1,35 @@
+
+/* Team Scroll Container */
+.team-scroll-container {
+  height: 80vh;
+  overflow-y: auto;
+  padding: 20px;
+  background: transparent;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.team-scroll-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* .team-scroll-container::-webkit-scrollbar-track {
+  background: rgba(13, 97, 168, 0.1);
+  border-radius: 10px;
+} */
+
+.team-scroll-container::-webkit-scrollbar-thumb {
+  background: var(--blue);
+  border-radius: 10px;
+}
+
+.team-scroll-container::-webkit-scrollbar-thumb:hover {
+  background: var(--blue-light);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  padding: 10px;
+}
