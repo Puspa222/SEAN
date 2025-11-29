@@ -561,13 +561,8 @@
     background: var(--bg);
   }
   
-  .about-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;
-    align-items: center;
-    margin-top: 50px;
-  }
+
+
   
   .about-text h2 {
     font-size: 2.2rem;

@@ -1,35 +1,38 @@
-
-/* Team Scroll Container */
-.team-scroll-container {
-  height: 80vh;
-  overflow-y: auto;
-  padding: 20px;
-  background: transparent;
-  border-radius: 20px;
-  box-shadow: var(--shadow);
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2vw;
+    width: 100%;
+    align-items: flex-start;
 }
 
-.team-scroll-container::-webkit-scrollbar {
-  width: 8px;
+.left-fixed {
+    position: sticky;
+    top: 80px;
+    align-self: flex-start;
+    min-width: 220px;
+    max-width: 500px;
+    padding-top:40px;
+    padding-bottom:40px;
+    width: 25vw;
 }
 
-/* .team-scroll-container::-webkit-scrollbar-track {
-  background: rgba(13, 97, 168, 0.1);
-  border-radius: 10px;
-} */
-
-.team-scroll-container::-webkit-scrollbar-thumb {
-  background: var(--blue);
-  border-radius: 10px;
+.right-scroll {
+    flex: 1 1 300px;
+    overflow: hidden;
 }
 
-.team-scroll-container::-webkit-scrollbar-thumb:hover {
-  background: var(--blue-light);
-}
-
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 25px;
-  padding: 10px;
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .left-fixed,
+    .right-scroll {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+        position: static;
+        top: auto;
+    }
 }
